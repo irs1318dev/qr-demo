@@ -1,0 +1,11 @@
+[project]
+name = "qrd"
+version = "0.1.0"
+description = "Demonstrate how to create and read QR codes in Python."
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "opencv-python>=4.12.0.88",
+    "segno>=1.6.6",
+]
+
